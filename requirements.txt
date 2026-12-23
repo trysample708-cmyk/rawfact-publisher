@@ -1,0 +1,5 @@
+streamlit>=1.69,<2
+google-genai>=1.55,<3
+google-api-python-client>=2.160,<3
+google-auth>=2.38,<3
+google-auth-oauthlib>=1.2,<2

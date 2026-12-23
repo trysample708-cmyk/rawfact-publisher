@@ -1,0 +1,34 @@
+# Private local state and authentication
+local_data/
+*.json
+*.sqlite*
+*.db*
+*.tmp
+.env*
+*.pem
+*.key
+*.log
+.streamlit/secrets.toml
+# Media and exports
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mpg
+*.mpeg
+*.wmv
+*.avi
+*.3gp
+*.mp3
+*.wav
+*.zip
+# Local tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
